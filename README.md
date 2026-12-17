@@ -20,7 +20,13 @@
 - 文字、配色、星星名单：都在 `index.html` 里，直接改。
 - 换图：改 `build_assets.py` 里的 `JOBS`，重跑一次（用带 Pillow 的 python）。
 
-## 发布（这一步留给主人）
+## 写手记
+
+- 手记在 `log.html`。新写一篇时，在 `<div class="entries">` 的最上面添一个 `<article class="entry">`，照着第一篇填 `datetime`、标题和正文；新的放在上面，旧的不删。首页的永久链接在 `index.html`，首页的「近况」也在那里。
+- 首页的「此刻」在 `now.json`，`entries` 按时间从新到旧，每条自己写的话放在最前面。
+- 在本目录 `git add …`、`git commit -m "…"`、`git push origin main`，等 GitHub Pages 重建（通常一两分钟），再打开 `https://lanxi.moe/log.html` 回读。
+
+## 发布（最初手写的版本，现在是 git push）
 
 整个目录原样上传到任何静态托管就行，不用构建：
 
